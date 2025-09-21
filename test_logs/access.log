@@ -1,0 +1,10 @@
+2024-08-16 10:30:00 GET /api/users 200 45ms
+2024-08-16 10:31:15 POST /api/login 401 12ms
+2024-08-16 10:36:10 POST /api/login 200 156ms
+2024-08-16 10:40:33 GET /api/dashboard 200 89ms
+2024-08-16 10:42:18 PUT /api/users/123 200 234ms
+2024-08-16 10:45:22 GET /api/reports 200 1205ms
+2024-08-16 10:47:55 DELETE /api/temp/456 204 67ms
+2024-08-16 10:50:11 GET /api/health 200 3ms
+2024-08-16 10:55:33 POST /api/upload 413 45ms
+2024-08-16 11:00:00 GET /api/stats 200 678ms

@@ -1,0 +1,10 @@
+2024-08-16 10:30:45 CRITICAL Database connection failed: Connection timeout
+2024-08-16 10:31:22 ERROR SQL query failed: Syntax error in SELECT statement
+2024-08-16 10:35:18 ERROR Authentication service unavailable
+2024-08-16 10:36:44 ERROR File not found: /tmp/upload_abc123.tmp
+2024-08-16 10:42:15 ERROR Permission denied: Unable to write to /var/data/
+2024-08-16 10:45:33 CRITICAL Out of memory error: Cannot allocate 512MB
+2024-08-16 10:47:22 ERROR Network timeout: Failed to reach external API
+2024-08-16 10:50:11 ERROR Invalid JSON payload in request body
+2024-08-16 10:55:44 ERROR Rate limit exceeded for IP 192.168.1.100
+2024-08-16 11:00:15 ERROR Backup process failed: Disk space insufficient
